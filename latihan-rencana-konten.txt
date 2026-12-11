@@ -4,3 +4,4 @@ RENCANA KONTEN
 - PHP frameworks
 - Interview
 - vlog
+- posting
