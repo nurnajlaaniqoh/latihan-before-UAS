@@ -2,3 +2,5 @@ latihan sebelum UAS
 - Belajar membuat layout
 - Menyimpan semua sourche code di folder
 - Belajar branch
+- Memahami github
+- Menonton tutuorial di youtube
